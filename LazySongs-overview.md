@@ -1,5 +1,3 @@
-# LazySongs overview
-
 App for managing custom BeatSaber songs and playlists. It uses ADB to connect to you Quest device (like SideQuest app or ModsBeforeFriday).
 
 This is just a rough summary of features.
